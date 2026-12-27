@@ -1,0 +1,32 @@
+#include<stdio.h>
+#include<stdlib.h>
+ 
+
+int Summation(int iNo)
+{ 
+    int iCnt = 0 , iSum = 0;   //local variables
+  
+          //1      //2           //3
+    for(iCnt = 1; iCnt <= iNo; iCnt++)
+    {
+        iSum = iSum + iCnt;      //4
+        
+    }
+    return iSum;                
+
+}    
+int main()
+{   int iValue = 0 , iRet = 0;
+   
+
+    printf("Enter number : \n");
+    scanf("%d",&iValue);
+
+    iRet = Summation(iValue);     //->28
+
+    printf("Summation is : %d\n",iRet);
+    
+    return EXIT_SUCCESS;
+}
+     
+
